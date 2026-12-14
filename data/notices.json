@@ -1,13 +1,11 @@
 {
-  "generated_at": "2026-12-13T07:18:51+00:00",
+  "generated_at": "2026-12-14T00:27:53+00:00",
   "source_count": 29,
-  "ok_count": 15,
+  "ok_count": 18,
   "failed_sources": [
     "kaist_ug",
     "kaist_grad",
     "postech_grad",
-    "unist_ug",
-    "unist_grad",
     "yonsei_adm",
     "sshs",
     "gbs",
@@ -15,7 +13,6 @@
     "kofac",
     "nrf",
     "moe",
-    "kmo",
     "kjmo"
   ],
   "sources_status": [
@@ -72,16 +69,16 @@
       "org": "UNIST",
       "org_type": "univ",
       "url": "https://adm-u.unist.ac.kr/admission/index.do",
-      "ok": false,
-      "item_count": 0
+      "ok": true,
+      "item_count": 15
     },
     {
       "id": "unist_grad",
       "org": "UNIST",
       "org_type": "univ",
       "url": "https://adm-g.unist.ac.kr/admg/index.do",
-      "ok": false,
-      "item_count": 0
+      "ok": true,
+      "item_count": 15
     },
     {
       "id": "gist_grad",
@@ -208,8 +205,8 @@
       "org": "한국수학올림피아드(KMO)·대한수학회",
       "org_type": "olympiad",
       "url": "https://www.kmo.or.kr/",
-      "ok": false,
-      "item_count": 0
+      "ok": true,
+      "item_count": 12
     },
     {
       "id": "kjmo",
@@ -272,7 +269,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "56a1812ee02582d1",
@@ -292,7 +289,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:44+00:00"
+      "collected_at": "2026-12-14T00:27:46+00:00"
     },
     {
       "uid": "9cfdf1884e7a1dfa",
@@ -312,7 +309,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:44+00:00"
+      "collected_at": "2026-12-14T00:27:46+00:00"
     },
     {
       "uid": "8919f86aafdd0d34",
@@ -351,7 +348,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:49+00:00"
+      "collected_at": "2026-12-14T00:27:51+00:00"
     },
     {
       "uid": "dea58ea4f49dcae1",
@@ -390,7 +387,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "9fb0556b0a221208",
@@ -409,7 +406,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:18+00:00"
+      "collected_at": "2026-12-14T00:27:01+00:00"
     },
     {
       "uid": "056f493b1696376a",
@@ -466,7 +463,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:18+00:00"
+      "collected_at": "2026-12-14T00:27:01+00:00"
     },
     {
       "uid": "617e1479ff441320",
@@ -523,7 +520,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:18+00:00"
+      "collected_at": "2026-12-14T00:27:01+00:00"
     },
     {
       "uid": "c9748ea64809fbf6",
@@ -542,7 +539,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:18+00:00"
+      "collected_at": "2026-12-14T00:27:01+00:00"
     },
     {
       "uid": "a28803dc3f9bdd90",
@@ -599,7 +596,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:23+00:00"
+      "collected_at": "2026-12-14T00:27:05+00:00"
     },
     {
       "uid": "503f9dd8b51fe679",
@@ -618,7 +615,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:23+00:00"
+      "collected_at": "2026-12-14T00:27:05+00:00"
     },
     {
       "uid": "18782f797ef98f2d",
@@ -656,7 +653,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:18+00:00"
+      "collected_at": "2026-12-14T00:27:01+00:00"
     },
     {
       "uid": "f6bea749dff5784a",
@@ -675,7 +672,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:18+00:00"
+      "collected_at": "2026-12-14T00:27:01+00:00"
     },
     {
       "uid": "f3f4ca218d009027",
@@ -694,7 +691,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:23+00:00"
+      "collected_at": "2026-12-14T00:27:05+00:00"
     },
     {
       "uid": "0e957e9130656b1c",
@@ -753,7 +750,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:20+00:00"
+      "collected_at": "2026-12-14T00:27:03+00:00"
     },
     {
       "uid": "b32b61d964c2d14d",
@@ -793,7 +790,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:49+00:00"
+      "collected_at": "2026-12-14T00:27:51+00:00"
     },
     {
       "uid": "8670632c219e2522",
@@ -832,7 +829,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-12T17:40:31+00:00"
+      "collected_at": "2026-12-14T00:27:42+00:00"
     },
     {
       "uid": "b5cb9267c0cabb3e",
@@ -852,7 +849,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-12T17:40:31+00:00"
+      "collected_at": "2026-12-14T00:27:42+00:00"
     },
     {
       "uid": "2c8eff75812834d1",
@@ -872,7 +869,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:46+00:00"
+      "collected_at": "2026-12-14T00:27:48+00:00"
     },
     {
       "uid": "57041fcd133cb697",
@@ -1010,7 +1007,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:18+00:00"
+      "collected_at": "2026-12-14T00:27:01+00:00"
     },
     {
       "uid": "10f75486c46e450a",
@@ -1050,7 +1047,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:20+00:00"
+      "collected_at": "2026-12-14T00:27:03+00:00"
     },
     {
       "uid": "1e836b508ed12bfe",
@@ -1091,7 +1088,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-12T17:40:31+00:00"
+      "collected_at": "2026-12-14T00:27:42+00:00"
     },
     {
       "uid": "eefaca10f6d44762",
@@ -1112,7 +1109,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:20+00:00"
+      "collected_at": "2026-12-14T00:27:03+00:00"
     },
     {
       "uid": "87fd5ec1fc3e6af3",
@@ -1152,7 +1149,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:18+00:00"
+      "collected_at": "2026-12-14T00:27:01+00:00"
     },
     {
       "uid": "cd752a64595c7b3b",
@@ -1211,7 +1208,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-12T17:40:31+00:00"
+      "collected_at": "2026-12-14T00:27:42+00:00"
     },
     {
       "uid": "84926e131e2979f9",
@@ -1351,7 +1348,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:18+00:00"
+      "collected_at": "2026-12-14T00:27:01+00:00"
     },
     {
       "uid": "60fb081afcdac2b2",
@@ -1486,7 +1483,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:18+00:00"
+      "collected_at": "2026-12-14T00:27:01+00:00"
     },
     {
       "uid": "ea319239cc96d0b1",
@@ -1639,7 +1636,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:49+00:00"
+      "collected_at": "2026-12-14T00:27:51+00:00"
     },
     {
       "uid": "85ccc3dd4feac726",
@@ -1779,7 +1776,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:20+00:00"
+      "collected_at": "2026-12-14T00:27:03+00:00"
     },
     {
       "uid": "5f5765b39e1990fe",
@@ -1879,7 +1876,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:23+00:00"
+      "collected_at": "2026-12-14T00:27:05+00:00"
     },
     {
       "uid": "908ece098c94988a",
@@ -2066,7 +2063,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:49+00:00"
+      "collected_at": "2026-12-14T00:27:51+00:00"
     },
     {
       "uid": "b6ee21e7ec0b0c74",
@@ -2085,7 +2082,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:49+00:00"
+      "collected_at": "2026-12-14T00:27:51+00:00"
     },
     {
       "uid": "1b8247e39ba014aa",
@@ -2531,7 +2528,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-12T17:40:31+00:00"
+      "collected_at": "2026-12-14T00:27:42+00:00"
     },
     {
       "uid": "a9ff9df9922e2d57",
@@ -2824,7 +2821,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-12T17:40:31+00:00"
+      "collected_at": "2026-12-14T00:27:42+00:00"
     },
     {
       "uid": "4069d8801f144e5d",
@@ -3198,7 +3195,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-12T17:40:31+00:00"
+      "collected_at": "2026-12-14T00:27:42+00:00"
     },
     {
       "uid": "eba9dd43a2af884e",
@@ -3218,7 +3215,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-12T17:40:31+00:00"
+      "collected_at": "2026-12-14T00:27:42+00:00"
     },
     {
       "uid": "513a0989539c8e9e",
@@ -3460,7 +3457,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:23+00:00"
+      "collected_at": "2026-12-14T00:27:05+00:00"
     },
     {
       "uid": "c68f6b0f8e07f409",
@@ -3480,7 +3477,7 @@
         "입학/입시",
         "정책/보도"
       ],
-      "collected_at": "2026-12-13T07:16:23+00:00"
+      "collected_at": "2026-12-14T00:27:05+00:00"
     },
     {
       "uid": "f57f1c084a4a4a7f",
@@ -3792,7 +3789,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:23+00:00"
+      "collected_at": "2026-12-14T00:27:05+00:00"
     },
     {
       "uid": "11adc9b846e3629b",
@@ -3812,7 +3809,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:20+00:00"
+      "collected_at": "2026-12-14T00:27:03+00:00"
     },
     {
       "uid": "1416c471beea3f2c",
@@ -3873,7 +3870,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:46+00:00"
+      "collected_at": "2026-12-14T00:27:48+00:00"
     },
     {
       "uid": "038e6a6d0324e7af",
@@ -4084,7 +4081,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:23+00:00"
+      "collected_at": "2026-12-14T00:27:05+00:00"
     },
     {
       "uid": "46a557de8d8f05fd",
@@ -4103,7 +4100,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:23+00:00"
+      "collected_at": "2026-12-14T00:27:05+00:00"
     },
     {
       "uid": "83113cc5c2607ba5",
@@ -4124,7 +4121,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:20+00:00"
+      "collected_at": "2026-12-14T00:27:03+00:00"
     },
     {
       "uid": "fad358ccc1742ade",
@@ -4183,7 +4180,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-12T17:40:31+00:00"
+      "collected_at": "2026-12-14T00:27:42+00:00"
     },
     {
       "uid": "debb70146f518f88",
@@ -4242,7 +4239,7 @@
         "입학/입시",
         "정책/보도"
       ],
-      "collected_at": "2026-12-13T07:16:23+00:00"
+      "collected_at": "2026-12-14T00:27:05+00:00"
     },
     {
       "uid": "8bf08c0435f52bf3",
@@ -4262,7 +4259,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:20+00:00"
+      "collected_at": "2026-12-14T00:27:03+00:00"
     },
     {
       "uid": "e505fcf4b77a9f01",
@@ -4301,7 +4298,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:20+00:00"
+      "collected_at": "2026-12-14T00:27:03+00:00"
     },
     {
       "uid": "bde7cf7810861481",
@@ -4322,7 +4319,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:20+00:00"
+      "collected_at": "2026-12-14T00:27:03+00:00"
     },
     {
       "uid": "85d4f23cd969b334",
@@ -4342,7 +4339,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:16:20+00:00"
+      "collected_at": "2026-12-14T00:27:03+00:00"
     },
     {
       "uid": "1f36bc96e4db5a49",
@@ -4402,7 +4399,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:46+00:00"
+      "collected_at": "2026-12-14T00:27:48+00:00"
     },
     {
       "uid": "faa74afad5cbe7ee",
@@ -4422,7 +4419,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:46+00:00"
+      "collected_at": "2026-12-14T00:27:48+00:00"
     },
     {
       "uid": "a19a266948460ee4",
@@ -4442,7 +4439,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-12T17:40:31+00:00"
+      "collected_at": "2026-12-14T00:27:42+00:00"
     },
     {
       "uid": "f6389c36fb6a0bf6",
@@ -4462,7 +4459,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-12T17:40:31+00:00"
+      "collected_at": "2026-12-14T00:27:42+00:00"
     },
     {
       "uid": "e548de0126fc2a79",
@@ -4501,7 +4498,597 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:46+00:00"
+      "collected_at": "2026-12-14T00:27:48+00:00"
+    },
+    {
+      "uid": "d2ca050c36d1edf7",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "International Undergraduate Admissions",
+      "link": "https://www.unist.ac.kr/admission-eng/index.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "e79670e5eed37a75",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "Why UNIST",
+      "link": "https://adm-u.unist.ac.kr/admission/introduction/unist-overview.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "d23060187bcdb064",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "UNIST 웹진",
+      "link": "https://webzine.unist.ac.kr",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "eaf84256cc8e7b07",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "International Undergraduate Admissions",
+      "link": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "3fb7d37301f98b1d",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "온라인 입학상담",
+      "link": "https://adm-u.unist.ac.kr/admission/application/application.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "de19fbb35790fdac",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "권역별 입학설명회",
+      "link": "https://adm-u.unist.ac.kr/admission/application/admission-information.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "9f4d87f2146b7b0b",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "찾아가는 고교 입학설명회",
+      "link": "https://adm-u.unist.ac.kr/admission/application/high-school-entrance-information.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "0e7c2ae91996ba90",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "고교생 본원 방문 프로그램",
+      "link": "https://adm-u.unist.ac.kr/admission/application/high-school-student-visit.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "b79831de11631242",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "재학생 모교 방문",
+      "link": "https://adm-u.unist.ac.kr/admission/application/old-school.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "b55cdf08af44fcd0",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "Explorer@UNIST",
+      "link": "https://adm-u.unist.ac.kr/admission/application/eu-application.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "bbf562ea8b0e827e",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "E@U 접수확인",
+      "link": "https://adm-u.unist.ac.kr/admission/application/eu-receipt-confirmation.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "8314dab81b9452d7",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "수시모집 자세히 보기",
+      "link": "https://adm-u.unist.ac.kr/admission/guide/admissions-process.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "8738cf894fec33cc",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "정시모집 자세히 보기",
+      "link": "https://adm-u.unist.ac.kr/admission/guide/regular-recruitment.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "d6e9146208fa9432",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "편입학 자세히 보기",
+      "link": "https://adm-u.unist.ac.kr/admission/guide/transfer-admission.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "a84d5154defc40e8",
+      "source_id": "unist_ug",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "과학영재 선발 자세히 보기",
+      "link": "https://adm-u.unist.ac.kr/admission/guide/science-talents.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:09+00:00"
+    },
+    {
+      "uid": "c8e21e554c630530",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "International Graduate Admissions",
+      "link": "https://adm-g.unist.ac.kr/admg-eng/index.do",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "8301d119621c76a9",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "Steps to Apply",
+      "link": "https://adm-g.unist.ac.kr/admg/apply/step-to-apply.do",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "06548f8eb8c9ff87",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "UNIST CAMPUS LIFE",
+      "link": "https://www.unist.ac.kr/unist/life/dormitory.do",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "63d2824009909f8c",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "UNIST NEWS",
+      "link": "https://www.unist.ac.kr/unist/center/resualt.do",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "7a4ee85aae0a59cc",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "U-SURF/WURF",
+      "link": "https://adm-g.unist.ac.kr/admg/program/uswurf.do",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "1ea5731fe8f340c3",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "OPEN-LAB",
+      "link": "https://adm-g.unist.ac.kr/admg/program/open-lab.do",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "60a37e8572412c3c",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "Grad Meet 입학간담회",
+      "link": "https://adm-g.unist.ac.kr/admg/program/visiting-admissions.do",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "6c26d503e9afd78d",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "온/오프라인 입학설명회",
+      "link": "https://adm-g.unist.ac.kr/admg/program/admissions.do",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "74167f9408f9755f",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "Contact us",
+      "link": "https://adm-g.unist.ac.kr/admg/community/contact-us.do",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "ea6ef8b5bea09b8f",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "ScholarWorks@UNIST UNIST 연구분야와 교수 정보를 살펴보세요. 자세히 보기",
+      "link": "https://scholarworks.unist.ac.kr/",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타",
+        "정보/컴퓨터"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "fbb970857ce5fd74",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "노바투스대학원 자세히 보기",
+      "link": "https://novatus.unist.ac.kr/",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "fdc8aa9af658ab9a",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "기술경영전문대학원 자세히 보기",
+      "link": "https://mot.unist.ac.kr/",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "40af7908b6e4948b",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "2027. 1월",
+      "link": "https://adm-g.unist.ac.kr",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "da6ee44a8bdaa950",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "04.06~04.15 2026학년도 후기 대학원과정 원서접수 원서접수",
+      "link": "javascript:void(0);",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
+    },
+    {
+      "uid": "8d8ce4600fe83bf4",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "06.15~06.30 2026학년도 U-SURF 합격자 발표 연구인턴프로그램",
+      "link": "https://adm-g.unist.ac.kr/admg/community/notice.do?mode=view&articleNo=300731&article.offset=0&articleLimit=10",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-14T00:27:11+00:00"
     },
     {
       "uid": "f9e1b02cbdffe381",
@@ -4521,7 +5108,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "5fe165200e2019e9",
@@ -4541,7 +5128,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "f72083b7cb98ee8e",
@@ -4561,7 +5148,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "7c79107d2e077fda",
@@ -4581,7 +5168,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "b3c792778bf6477f",
@@ -4601,7 +5188,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "cab55d5de0f6e425",
@@ -4621,7 +5208,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "151d53ff7f5889fa",
@@ -4641,7 +5228,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "347a01ee797b92fe",
@@ -4661,7 +5248,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "0dc49fafe6a27af2",
@@ -4681,7 +5268,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "ade1d41a47bd993e",
@@ -4701,7 +5288,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "72c3e34b37c7f4e7",
@@ -4721,7 +5308,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "5f5bc8c54b3afb5d",
@@ -4741,7 +5328,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "32fbce141d19a0d2",
@@ -4761,7 +5348,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:22+00:00"
+      "collected_at": "2026-12-14T00:27:15+00:00"
     },
     {
       "uid": "f8ec5345df82c8f6",
@@ -4781,7 +5368,7 @@
         "연구/R&E",
         "행사/설명회"
       ],
-      "collected_at": "2026-12-13T07:17:26+00:00"
+      "collected_at": "2026-12-14T00:27:18+00:00"
     },
     {
       "uid": "42c071f2f717b778",
@@ -4802,7 +5389,7 @@
         "연구/R&E",
         "행사/설명회"
       ],
-      "collected_at": "2026-12-13T07:17:26+00:00"
+      "collected_at": "2026-12-14T00:27:18+00:00"
     },
     {
       "uid": "31b921f2b1fc60e6",
@@ -4822,7 +5409,7 @@
         "연구/R&E",
         "행사/설명회"
       ],
-      "collected_at": "2026-12-13T07:17:26+00:00"
+      "collected_at": "2026-12-14T00:27:18+00:00"
     },
     {
       "uid": "0c225de51c2d55a5",
@@ -4841,7 +5428,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "0a3c5e12fa213964",
@@ -4860,7 +5447,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "d3403dfd9f486f9c",
@@ -4879,7 +5466,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "61ab2ccc3cc0cd26",
@@ -4898,7 +5485,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "efd91609385853db",
@@ -4918,7 +5505,7 @@
         "영재교육",
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "cb709de0f98e79d7",
@@ -4937,7 +5524,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "5ba2b4b9b124d574",
@@ -4956,7 +5543,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "10c950d011ad8904",
@@ -4975,7 +5562,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "fee7ddf139a06902",
@@ -4994,7 +5581,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "58a79b1757660466",
@@ -5013,7 +5600,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "82539321b5b20c1b",
@@ -5032,7 +5619,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "b6f5dc62648fde8a",
@@ -5051,7 +5638,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "37ca966b4eb10996",
@@ -5070,7 +5657,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "67d6eeaa5c504fbb",
@@ -5089,7 +5676,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "36f6169e5434af85",
@@ -5108,7 +5695,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:30+00:00"
+      "collected_at": "2026-12-14T00:27:23+00:00"
     },
     {
       "uid": "c14ab210dc434078",
@@ -5128,7 +5715,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:34+00:00"
+      "collected_at": "2026-12-14T00:27:27+00:00"
     },
     {
       "uid": "88ff16390d66a879",
@@ -5147,7 +5734,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:34+00:00"
+      "collected_at": "2026-12-14T00:27:27+00:00"
     },
     {
       "uid": "0a0e6530bc2acd56",
@@ -5166,7 +5753,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:34+00:00"
+      "collected_at": "2026-12-14T00:27:27+00:00"
     },
     {
       "uid": "420cacd62a667506",
@@ -5185,7 +5772,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:34+00:00"
+      "collected_at": "2026-12-14T00:27:27+00:00"
     },
     {
       "uid": "2614d5252d862489",
@@ -5204,7 +5791,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:34+00:00"
+      "collected_at": "2026-12-14T00:27:27+00:00"
     },
     {
       "uid": "de4e11c200fbce2f",
@@ -5223,7 +5810,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:34+00:00"
+      "collected_at": "2026-12-14T00:27:27+00:00"
     },
     {
       "uid": "18e4f69e051a515e",
@@ -5242,7 +5829,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:34+00:00"
+      "collected_at": "2026-12-14T00:27:27+00:00"
     },
     {
       "uid": "42d412ecbae18207",
@@ -5261,7 +5848,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:34+00:00"
+      "collected_at": "2026-12-14T00:27:27+00:00"
     },
     {
       "uid": "ef77853b86722b50",
@@ -5280,7 +5867,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:34+00:00"
+      "collected_at": "2026-12-14T00:27:27+00:00"
     },
     {
       "uid": "0f6f4d7726edea9c",
@@ -5299,7 +5886,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:34+00:00"
+      "collected_at": "2026-12-14T00:27:27+00:00"
     },
     {
       "uid": "caed74b816ab2620",
@@ -5318,7 +5905,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:34+00:00"
+      "collected_at": "2026-12-14T00:27:27+00:00"
     },
     {
       "uid": "f302b461d0f5e6a0",
@@ -5337,7 +5924,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:34+00:00"
+      "collected_at": "2026-12-14T00:27:27+00:00"
     },
     {
       "uid": "c6f522ac5f24d7a4",
@@ -5356,7 +5943,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-13T07:17:34+00:00"
+      "collected_at": "2026-12-14T00:27:27+00:00"
     },
     {
       "uid": "44c55c456ca09db1",
@@ -5376,7 +5963,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "ba4e35f1112d611c",
@@ -5396,7 +5983,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "2c96939849d9ee6f",
@@ -5416,7 +6003,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "a53c6bd42d0a15f0",
@@ -5436,7 +6023,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "6af8fd893b0f9ed0",
@@ -5456,7 +6043,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "a115e17f39bde29f",
@@ -5476,7 +6063,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "a1ff110abfbc3737",
@@ -5496,7 +6083,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "b22e53ce3b0281ad",
@@ -5516,7 +6103,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "4709bbb53a7ab49d",
@@ -5536,7 +6123,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "402de6e8fe9d29e5",
@@ -5556,7 +6143,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "6b6f775a9fdc923f",
@@ -5578,7 +6165,7 @@
         "영재교육",
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "aed37c3a96cc53e1",
@@ -5598,7 +6185,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "dea7797e33c5a3d5",
@@ -5618,7 +6205,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "25a0f292246c7f51",
@@ -5639,7 +6226,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "8de517ec8c81b4f1",
@@ -5659,7 +6246,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:43+00:00"
+      "collected_at": "2026-12-14T00:27:35+00:00"
     },
     {
       "uid": "2418e2398f653e82",
@@ -5680,7 +6267,7 @@
         "영재교육",
         "행사/설명회"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "3e389c0f0c2aead0",
@@ -5700,7 +6287,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "95878b9d28a33927",
@@ -5720,7 +6307,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "63a07215be675743",
@@ -5740,7 +6327,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "dc5f180c9dbb1549",
@@ -5760,7 +6347,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "b7c3a0f6c9417d05",
@@ -5781,7 +6368,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "a636c3163d4b8d6a",
@@ -5801,7 +6388,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "695ac1899e65286a",
@@ -5821,7 +6408,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "ba79adfcbac5db98",
@@ -5841,7 +6428,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "9f8aa27f44acd0d4",
@@ -5861,7 +6448,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "2d9c6d40738cb8ea",
@@ -5883,7 +6470,7 @@
         "영재교육",
         "행사/설명회"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "b5d00bb7089d624b",
@@ -5904,7 +6491,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "ab347ebb705ad372",
@@ -5925,7 +6512,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "0adfbb222cabd729",
@@ -5945,7 +6532,7 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
     },
     {
       "uid": "0c09e9a6bf3464d9",
@@ -5965,7 +6552,27 @@
       "category": [
         "영재교육"
       ],
-      "collected_at": "2026-12-13T07:17:47+00:00"
+      "collected_at": "2026-12-14T00:27:39+00:00"
+    },
+    {
+      "uid": "dbd6356ebbadd363",
+      "source_id": "kmo",
+      "org": "한국수학올림피아드(KMO)·대한수학회",
+      "org_type": "olympiad",
+      "title": "kmo@kms.or.kr",
+      "link": "mailto:kmo@kms.or.kr",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "수학"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-14T00:27:42+00:00"
     },
     {
       "uid": "693528d3fed35bbf",
@@ -5985,7 +6592,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:44+00:00"
+      "collected_at": "2026-12-14T00:27:46+00:00"
     },
     {
       "uid": "ae27a6ea890ea426",
@@ -6005,7 +6612,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:44+00:00"
+      "collected_at": "2026-12-14T00:27:46+00:00"
     },
     {
       "uid": "072442ae7b65d0f3",
@@ -6025,7 +6632,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:44+00:00"
+      "collected_at": "2026-12-14T00:27:46+00:00"
     },
     {
       "uid": "9adc805175fd29c9",
@@ -6045,7 +6652,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:44+00:00"
+      "collected_at": "2026-12-14T00:27:46+00:00"
     },
     {
       "uid": "81030ae0d7b8eb38",
@@ -6065,7 +6672,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:44+00:00"
+      "collected_at": "2026-12-14T00:27:46+00:00"
     },
     {
       "uid": "ade3829730b95332",
@@ -6085,7 +6692,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:44+00:00"
+      "collected_at": "2026-12-14T00:27:46+00:00"
     },
     {
       "uid": "4945b66dea4f059d",
@@ -6105,7 +6712,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:44+00:00"
+      "collected_at": "2026-12-14T00:27:46+00:00"
     },
     {
       "uid": "14593ab2db9c124d",
@@ -6125,7 +6732,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:44+00:00"
+      "collected_at": "2026-12-14T00:27:46+00:00"
     },
     {
       "uid": "dd3e297d0ec5d2de",
@@ -6145,7 +6752,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:46+00:00"
+      "collected_at": "2026-12-14T00:27:48+00:00"
     },
     {
       "uid": "b49ff5083b3cf879",
@@ -6165,7 +6772,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:46+00:00"
+      "collected_at": "2026-12-14T00:27:48+00:00"
     },
     {
       "uid": "a516628ca2575115",
@@ -6185,7 +6792,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:46+00:00"
+      "collected_at": "2026-12-14T00:27:48+00:00"
     },
     {
       "uid": "3d691098799fa368",
@@ -6205,7 +6812,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:46+00:00"
+      "collected_at": "2026-12-14T00:27:48+00:00"
     },
     {
       "uid": "441529116cf29e68",
@@ -6225,7 +6832,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:46+00:00"
+      "collected_at": "2026-12-14T00:27:48+00:00"
     },
     {
       "uid": "e12ccec2d35e0463",
@@ -6245,7 +6852,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:46+00:00"
+      "collected_at": "2026-12-14T00:27:48+00:00"
     },
     {
       "uid": "05ca36a6cc667d6b",
@@ -6264,7 +6871,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:49+00:00"
+      "collected_at": "2026-12-14T00:27:51+00:00"
     },
     {
       "uid": "fe02fead5bfbd837",
@@ -6285,7 +6892,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-13T07:18:51+00:00"
+      "collected_at": "2026-12-14T00:27:53+00:00"
     },
     {
       "uid": "33590467b84259a5",
@@ -6470,616 +7077,6 @@
         "입학/입시"
       ],
       "collected_at": "2026-12-12T17:39:33+00:00"
-    },
-    {
-      "uid": "d2ca050c36d1edf7",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "International Undergraduate Admissions",
-      "link": "https://www.unist.ac.kr/admission-eng/index.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "e79670e5eed37a75",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "Why UNIST",
-      "link": "https://adm-u.unist.ac.kr/admission/introduction/unist-overview.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "d23060187bcdb064",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "UNIST 웹진",
-      "link": "https://webzine.unist.ac.kr",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "eaf84256cc8e7b07",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "International Undergraduate Admissions",
-      "link": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "3fb7d37301f98b1d",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "온라인 입학상담",
-      "link": "https://adm-u.unist.ac.kr/admission/application/application.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "de19fbb35790fdac",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "권역별 입학설명회",
-      "link": "https://adm-u.unist.ac.kr/admission/application/admission-information.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시",
-        "행사/설명회"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "9f4d87f2146b7b0b",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "찾아가는 고교 입학설명회",
-      "link": "https://adm-u.unist.ac.kr/admission/application/high-school-entrance-information.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시",
-        "행사/설명회"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "0e7c2ae91996ba90",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "고교생 본원 방문 프로그램",
-      "link": "https://adm-u.unist.ac.kr/admission/application/high-school-student-visit.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "b79831de11631242",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "재학생 모교 방문",
-      "link": "https://adm-u.unist.ac.kr/admission/application/old-school.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "b55cdf08af44fcd0",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "Explorer@UNIST",
-      "link": "https://adm-u.unist.ac.kr/admission/application/eu-application.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "bbf562ea8b0e827e",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "E@U 접수확인",
-      "link": "https://adm-u.unist.ac.kr/admission/application/eu-receipt-confirmation.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "8314dab81b9452d7",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "수시모집 자세히 보기",
-      "link": "https://adm-u.unist.ac.kr/admission/guide/admissions-process.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "8738cf894fec33cc",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "정시모집 자세히 보기",
-      "link": "https://adm-u.unist.ac.kr/admission/guide/regular-recruitment.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "d6e9146208fa9432",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "편입학 자세히 보기",
-      "link": "https://adm-u.unist.ac.kr/admission/guide/transfer-admission.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "a84d5154defc40e8",
-      "source_id": "unist_ug",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "과학영재 선발 자세히 보기",
-      "link": "https://adm-u.unist.ac.kr/admission/guide/science-talents.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:47+00:00"
-    },
-    {
-      "uid": "c8e21e554c630530",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "International Graduate Admissions",
-      "link": "https://adm-g.unist.ac.kr/admg-eng/index.do",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "8301d119621c76a9",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "Steps to Apply",
-      "link": "https://adm-g.unist.ac.kr/admg/apply/step-to-apply.do",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "06548f8eb8c9ff87",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "UNIST CAMPUS LIFE",
-      "link": "https://www.unist.ac.kr/unist/life/dormitory.do",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "63d2824009909f8c",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "UNIST NEWS",
-      "link": "https://www.unist.ac.kr/unist/center/resualt.do",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "7a4ee85aae0a59cc",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "U-SURF/WURF",
-      "link": "https://adm-g.unist.ac.kr/admg/program/uswurf.do",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "1ea5731fe8f340c3",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "OPEN-LAB",
-      "link": "https://adm-g.unist.ac.kr/admg/program/open-lab.do",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "60a37e8572412c3c",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "Grad Meet 입학간담회",
-      "link": "https://adm-g.unist.ac.kr/admg/program/visiting-admissions.do",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "6c26d503e9afd78d",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "온/오프라인 입학설명회",
-      "link": "https://adm-g.unist.ac.kr/admg/program/admissions.do",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시",
-        "행사/설명회"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "74167f9408f9755f",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "Contact us",
-      "link": "https://adm-g.unist.ac.kr/admg/community/contact-us.do",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "ea6ef8b5bea09b8f",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "ScholarWorks@UNIST UNIST 연구분야와 교수 정보를 살펴보세요. 자세히 보기",
-      "link": "https://scholarworks.unist.ac.kr/",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타",
-        "정보/컴퓨터"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "fbb970857ce5fd74",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "노바투스대학원 자세히 보기",
-      "link": "https://novatus.unist.ac.kr/",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "fdc8aa9af658ab9a",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "기술경영전문대학원 자세히 보기",
-      "link": "https://mot.unist.ac.kr/",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "40af7908b6e4948b",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "2027. 1월",
-      "link": "https://adm-g.unist.ac.kr",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "da6ee44a8bdaa950",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "04.06~04.15 2026학년도 후기 대학원과정 원서접수 원서접수",
-      "link": "javascript:void(0);",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "8d8ce4600fe83bf4",
-      "source_id": "unist_grad",
-      "org": "UNIST",
-      "org_type": "univ",
-      "title": "06.15~06.30 2026학년도 U-SURF 합격자 발표 연구인턴프로그램",
-      "link": "https://adm-g.unist.ac.kr/admg/community/notice.do?mode=view&articleNo=300731&article.offset=0&articleLimit=10",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-12T17:39:50+00:00"
-    },
-    {
-      "uid": "dbd6356ebbadd363",
-      "source_id": "kmo",
-      "org": "한국수학올림피아드(KMO)·대한수학회",
-      "org_type": "olympiad",
-      "title": "kmo@kms.or.kr",
-      "link": "mailto:kmo@kms.or.kr",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "수학"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-12T17:40:31+00:00"
     },
     {
       "uid": "aa046a84286c6ea1",
