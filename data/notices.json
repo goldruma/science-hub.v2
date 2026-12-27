@@ -1,10 +1,12 @@
 {
-  "generated_at": "2026-12-27T12:34:23+00:00",
+  "generated_at": "2026-12-27T19:24:55+00:00",
   "source_count": 29,
-  "ok_count": 18,
+  "ok_count": 16,
   "failed_sources": [
     "kaist_ug",
     "kaist_grad",
+    "gist_grad",
+    "gist_main",
     "yonsei_adm",
     "sshs",
     "gbs",
@@ -85,16 +87,16 @@
       "org": "GIST",
       "org_type": "univ",
       "url": "https://ewww.gist.ac.kr/gadm/main.html",
-      "ok": true,
-      "item_count": 15
+      "ok": false,
+      "item_count": 0
     },
     {
       "id": "gist_main",
       "org": "GIST",
       "org_type": "univ",
       "url": "https://www.gist.ac.kr/",
-      "ok": true,
-      "item_count": 3
+      "ok": false,
+      "item_count": 0
     },
     {
       "id": "dgist_adm",
@@ -268,7 +270,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:24+00:00"
+      "collected_at": "2026-12-27T19:23:06+00:00"
     },
     {
       "uid": "29cc1c6a8afd0a31",
@@ -287,7 +289,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:24+00:00"
+      "collected_at": "2026-12-27T19:23:06+00:00"
     },
     {
       "uid": "1e04a350e5dd31b5",
@@ -307,7 +309,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-27T12:34:19+00:00"
+      "collected_at": "2026-12-27T19:24:51+00:00"
     },
     {
       "uid": "fe5102893463e881",
@@ -326,7 +328,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-27T12:34:22+00:00"
+      "collected_at": "2026-12-27T19:24:54+00:00"
     },
     {
       "uid": "9ac55e8f0486a012",
@@ -425,7 +427,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:29+00:00"
+      "collected_at": "2026-12-27T19:23:11+00:00"
     },
     {
       "uid": "be5e926ae875708a",
@@ -445,7 +447,7 @@
         "입학/입시",
         "정책/보도"
       ],
-      "collected_at": "2026-12-27T12:33:24+00:00"
+      "collected_at": "2026-12-27T19:23:06+00:00"
     },
     {
       "uid": "97b661dc5ad0b9bb",
@@ -465,7 +467,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "7ac03da09c2942ff",
@@ -563,7 +565,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-27T12:34:17+00:00"
+      "collected_at": "2026-12-27T19:24:49+00:00"
     },
     {
       "uid": "56a1812ee02582d1",
@@ -622,7 +624,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-27T12:34:22+00:00"
+      "collected_at": "2026-12-27T19:24:54+00:00"
     },
     {
       "uid": "dea58ea4f49dcae1",
@@ -870,7 +872,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:29+00:00"
+      "collected_at": "2026-12-27T19:23:11+00:00"
     },
     {
       "uid": "503f9dd8b51fe679",
@@ -889,7 +891,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:29+00:00"
+      "collected_at": "2026-12-27T19:23:11+00:00"
     },
     {
       "uid": "18782f797ef98f2d",
@@ -927,7 +929,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:29+00:00"
+      "collected_at": "2026-12-27T19:23:11+00:00"
     },
     {
       "uid": "8127f912ec114975",
@@ -1024,7 +1026,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:27+00:00"
+      "collected_at": "2026-12-27T19:23:08+00:00"
     },
     {
       "uid": "b32b61d964c2d14d",
@@ -1064,7 +1066,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-27T12:34:22+00:00"
+      "collected_at": "2026-12-27T19:24:54+00:00"
     },
     {
       "uid": "8670632c219e2522",
@@ -1183,7 +1185,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "18cc9e66dd20dd81",
@@ -1341,7 +1343,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:27+00:00"
+      "collected_at": "2026-12-27T19:23:08+00:00"
     },
     {
       "uid": "547049e49329301b",
@@ -1362,7 +1364,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "7cff932973fe3a4b",
@@ -1383,7 +1385,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "ef72bf66b22becf8",
@@ -1403,7 +1405,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "1e836b508ed12bfe",
@@ -1486,7 +1488,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:27+00:00"
+      "collected_at": "2026-12-27T19:23:08+00:00"
     },
     {
       "uid": "87fd5ec1fc3e6af3",
@@ -1526,7 +1528,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:24+00:00"
+      "collected_at": "2026-12-27T19:23:06+00:00"
     },
     {
       "uid": "cd752a64595c7b3b",
@@ -1725,7 +1727,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:24+00:00"
+      "collected_at": "2026-12-27T19:23:06+00:00"
     },
     {
       "uid": "60fb081afcdac2b2",
@@ -1860,7 +1862,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:24+00:00"
+      "collected_at": "2026-12-27T19:23:06+00:00"
     },
     {
       "uid": "ea319239cc96d0b1",
@@ -2013,7 +2015,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-27T12:34:22+00:00"
+      "collected_at": "2026-12-27T19:24:54+00:00"
     },
     {
       "uid": "85ccc3dd4feac726",
@@ -2092,7 +2094,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:24+00:00"
+      "collected_at": "2026-12-27T19:23:06+00:00"
     },
     {
       "uid": "31d5fa6611d11daf",
@@ -2153,7 +2155,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:27+00:00"
+      "collected_at": "2026-12-27T19:23:08+00:00"
     },
     {
       "uid": "5f5765b39e1990fe",
@@ -2253,7 +2255,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:29+00:00"
+      "collected_at": "2026-12-27T19:23:11+00:00"
     },
     {
       "uid": "908ece098c94988a",
@@ -2440,7 +2442,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-27T12:34:22+00:00"
+      "collected_at": "2026-12-27T19:24:54+00:00"
     },
     {
       "uid": "b6ee21e7ec0b0c74",
@@ -3733,7 +3735,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:24+00:00"
+      "collected_at": "2026-12-27T19:23:06+00:00"
     },
     {
       "uid": "a1aec4015497a204",
@@ -3834,7 +3836,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:29+00:00"
+      "collected_at": "2026-12-27T19:23:11+00:00"
     },
     {
       "uid": "f57f1c084a4a4a7f",
@@ -3854,7 +3856,7 @@
         "입학/입시",
         "정책/보도"
       ],
-      "collected_at": "2026-12-27T12:33:24+00:00"
+      "collected_at": "2026-12-27T19:23:06+00:00"
     },
     {
       "uid": "c68f6b0f8e07f409",
@@ -3874,7 +3876,7 @@
         "입학/입시",
         "정책/보도"
       ],
-      "collected_at": "2026-12-27T12:33:29+00:00"
+      "collected_at": "2026-12-27T19:23:11+00:00"
     },
     {
       "uid": "724c70844e9ed064",
@@ -4128,7 +4130,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:24+00:00"
+      "collected_at": "2026-12-27T19:23:06+00:00"
     },
     {
       "uid": "2e68d5d2ce4a3663",
@@ -4166,7 +4168,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:29+00:00"
+      "collected_at": "2026-12-27T19:23:11+00:00"
     },
     {
       "uid": "11adc9b846e3629b",
@@ -4186,7 +4188,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:27+00:00"
+      "collected_at": "2026-12-27T19:23:08+00:00"
     },
     {
       "uid": "1416c471beea3f2c",
@@ -4247,7 +4249,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-27T12:34:19+00:00"
+      "collected_at": "2026-12-27T19:24:51+00:00"
     },
     {
       "uid": "038e6a6d0324e7af",
@@ -4458,7 +4460,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:29+00:00"
+      "collected_at": "2026-12-27T19:23:11+00:00"
     },
     {
       "uid": "46a557de8d8f05fd",
@@ -4477,7 +4479,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:29+00:00"
+      "collected_at": "2026-12-27T19:23:11+00:00"
     },
     {
       "uid": "83113cc5c2607ba5",
@@ -4498,7 +4500,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:27+00:00"
+      "collected_at": "2026-12-27T19:23:08+00:00"
     },
     {
       "uid": "fad358ccc1742ade",
@@ -4616,7 +4618,7 @@
         "입학/입시",
         "정책/보도"
       ],
-      "collected_at": "2026-12-27T12:33:29+00:00"
+      "collected_at": "2026-12-27T19:23:11+00:00"
     },
     {
       "uid": "8bf08c0435f52bf3",
@@ -4636,7 +4638,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:27+00:00"
+      "collected_at": "2026-12-27T19:23:08+00:00"
     },
     {
       "uid": "e505fcf4b77a9f01",
@@ -4675,7 +4677,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:27+00:00"
+      "collected_at": "2026-12-27T19:23:08+00:00"
     },
     {
       "uid": "bde7cf7810861481",
@@ -4696,7 +4698,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:27+00:00"
+      "collected_at": "2026-12-27T19:23:08+00:00"
     },
     {
       "uid": "85d4f23cd969b334",
@@ -4716,7 +4718,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:27+00:00"
+      "collected_at": "2026-12-27T19:23:08+00:00"
     },
     {
       "uid": "1f36bc96e4db5a49",
@@ -4776,7 +4778,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-27T12:34:19+00:00"
+      "collected_at": "2026-12-27T19:24:51+00:00"
     },
     {
       "uid": "faa74afad5cbe7ee",
@@ -4796,7 +4798,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-27T12:34:19+00:00"
+      "collected_at": "2026-12-27T19:24:51+00:00"
     },
     {
       "uid": "a19a266948460ee4",
@@ -4875,7 +4877,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-27T12:34:19+00:00"
+      "collected_at": "2026-12-27T19:24:51+00:00"
     },
     {
       "uid": "69be0dffeb4766ef",
@@ -4895,7 +4897,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "106326acc3823b00",
@@ -4915,7 +4917,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "3b399d6493f972cb",
@@ -4935,7 +4937,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "4d658d986094b420",
@@ -4955,7 +4957,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "f3fcc63933ddf325",
@@ -4975,7 +4977,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "3501c9d27fa5f99e",
@@ -4995,7 +4997,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "d8d0b2713b19195c",
@@ -5015,7 +5017,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "b8de9f051c2374eb",
@@ -5035,7 +5037,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "116749074db9ee92",
@@ -5055,7 +5057,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "1adf406dd15f24a2",
@@ -5075,7 +5077,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:31+00:00"
+      "collected_at": "2026-12-27T19:23:13+00:00"
     },
     {
       "uid": "d2ca050c36d1edf7",
@@ -5094,7 +5096,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "e79670e5eed37a75",
@@ -5113,7 +5115,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "d23060187bcdb064",
@@ -5132,7 +5134,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "eaf84256cc8e7b07",
@@ -5151,7 +5153,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "3fb7d37301f98b1d",
@@ -5170,7 +5172,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "de19fbb35790fdac",
@@ -5190,7 +5192,7 @@
         "입학/입시",
         "행사/설명회"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "9f4d87f2146b7b0b",
@@ -5210,7 +5212,7 @@
         "입학/입시",
         "행사/설명회"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "0e7c2ae91996ba90",
@@ -5229,7 +5231,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "b79831de11631242",
@@ -5248,7 +5250,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "b55cdf08af44fcd0",
@@ -5267,7 +5269,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "bbf562ea8b0e827e",
@@ -5286,7 +5288,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "8314dab81b9452d7",
@@ -5305,7 +5307,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "8738cf894fec33cc",
@@ -5324,7 +5326,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "d6e9146208fa9432",
@@ -5343,7 +5345,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "a84d5154defc40e8",
@@ -5363,7 +5365,7 @@
         "영재교육",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:34+00:00"
+      "collected_at": "2026-12-27T19:23:15+00:00"
     },
     {
       "uid": "c8e21e554c630530",
@@ -5383,7 +5385,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "8301d119621c76a9",
@@ -5403,7 +5405,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "06548f8eb8c9ff87",
@@ -5423,7 +5425,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "63d2824009909f8c",
@@ -5443,7 +5445,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "7a4ee85aae0a59cc",
@@ -5463,7 +5465,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "1ea5731fe8f340c3",
@@ -5483,7 +5485,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "60a37e8572412c3c",
@@ -5503,7 +5505,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "6c26d503e9afd78d",
@@ -5524,7 +5526,7 @@
         "입학/입시",
         "행사/설명회"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "74167f9408f9755f",
@@ -5544,7 +5546,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "ea6ef8b5bea09b8f",
@@ -5565,7 +5567,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "fbb970857ce5fd74",
@@ -5585,7 +5587,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "fdc8aa9af658ab9a",
@@ -5605,7 +5607,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "40af7908b6e4948b",
@@ -5625,7 +5627,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "da6ee44a8bdaa950",
@@ -5645,7 +5647,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
     },
     {
       "uid": "8d8ce4600fe83bf4",
@@ -5665,7 +5667,1490 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-27T12:33:36+00:00"
+      "collected_at": "2026-12-27T19:23:17+00:00"
+    },
+    {
+      "uid": "0c225de51c2d55a5",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "English Site",
+      "link": "https://www.dgist.ac.kr/iuadm/index.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "0a3c5e12fa213964",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "Channel D",
+      "link": "https://www.dgist.ac.kr/bbs/BBSMSTR_000000000080/list.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "d3403dfd9f486f9c",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "Why DGIST",
+      "link": "https://www.dgist.ac.kr/adm/sub01_01.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "61ab2ccc3cc0cd26",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "융복합대학 안내",
+      "link": "https://www.dgist.ac.kr/adm/sub01_02.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "efd91609385853db",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "과학영재선발제도",
+      "link": "https://www.dgist.ac.kr/prog/admsnQlscrTme/adm/sub02_07/intro.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "cb709de0f98e79d7",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "DGIST OPEN Campus",
+      "link": "https://www.dgist.ac.kr/prog/openCampus/adm/sub03_04/list.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "5ba2b4b9b124d574",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "입학자료 열람 및 다운로드",
+      "link": "https://www.dgist.ac.kr/prog/mtcltnData/adm/sub04_05/list.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "10c950d011ad8904",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "Facebook",
+      "link": "https://www.facebook.com/DGIST.KOREA",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "fee7ddf139a06902",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "Instagram",
+      "link": "https://www.instagram.com/dgist_korea/?hl=ko",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "58a79b1757660466",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "LinkedIN",
+      "link": "https://www.linkedin.com/school/dgist-daegu-gyeongbuk-institute-of-science-and-technology/about/",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "82539321b5b20c1b",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "Kakao Channel",
+      "link": "https://pf.kakao.com/_xetEPxb",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "b6f5dc62648fde8a",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "DGIST 대표",
+      "link": "https://www.dgist.ac.kr/kor/index.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "37ca966b4eb10996",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "DGIST 입학",
+      "link": "https://www.dgist.ac.kr/adm/index.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "67d6eeaa5c504fbb",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "DGIST 학생포털",
+      "link": "http://my.dgist.ac.kr/login.jsp",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "36f6169e5434af85",
+      "source_id": "dgist_adm",
+      "org": "DGIST",
+      "org_type": "univ",
+      "title": "DGIST Easy IT",
+      "link": "http://easyit.dgist.ac.kr/",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:20+00:00"
+    },
+    {
+      "uid": "c14ab210dc434078",
+      "source_id": "korea_univ_adm",
+      "org": "고려대학교",
+      "org_type": "univ",
+      "title": "모집요강(전기)",
+      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=690",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "공학",
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:25+00:00"
+    },
+    {
+      "uid": "88ff16390d66a879",
+      "source_id": "korea_univ_adm",
+      "org": "고려대학교",
+      "org_type": "univ",
+      "title": "모집요강(후기)",
+      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=1370",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:25+00:00"
+    },
+    {
+      "uid": "0a0e6530bc2acd56",
+      "source_id": "korea_univ_adm",
+      "org": "고려대학교",
+      "org_type": "univ",
+      "title": "전년도 모집요강",
+      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=740",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:25+00:00"
+    },
+    {
+      "uid": "420cacd62a667506",
+      "source_id": "korea_univ_adm",
+      "org": "고려대학교",
+      "org_type": "univ",
+      "title": "입시 관련 영상",
+      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=760",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:25+00:00"
+    },
+    {
+      "uid": "2614d5252d862489",
+      "source_id": "korea_univ_adm",
+      "org": "고려대학교",
+      "org_type": "univ",
+      "title": "성적표 리포팅 도착확인",
+      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=1010",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:25+00:00"
+    },
+    {
+      "uid": "de4e11c200fbce2f",
+      "source_id": "korea_univ_adm",
+      "org": "고려대학교",
+      "org_type": "univ",
+      "title": "고교별 합격자 조회",
+      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=1000",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:25+00:00"
+    },
+    {
+      "uid": "18e4f69e051a515e",
+      "source_id": "korea_univ_adm",
+      "org": "고려대학교",
+      "org_type": "univ",
+      "title": "International Students",
+      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=700",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:25+00:00"
+    },
+    {
+      "uid": "42d412ecbae18207",
+      "source_id": "korea_univ_adm",
+      "org": "고려대학교",
+      "org_type": "univ",
+      "title": "다양한 전공제도",
+      "link": "https://registrar.korea.ac.kr/eduinfo/info/major_double.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:25+00:00"
+    },
+    {
+      "uid": "ef77853b86722b50",
+      "source_id": "korea_univ_adm",
+      "org": "고려대학교",
+      "org_type": "univ",
+      "title": "입학처 오시는 길",
+      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=880",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:25+00:00"
+    },
+    {
+      "uid": "0f6f4d7726edea9c",
+      "source_id": "korea_univ_adm",
+      "org": "고려대학교",
+      "org_type": "univ",
+      "title": "서울캠퍼스 입학처",
+      "link": "https://oku.korea.ac.kr/oku/index.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:25+00:00"
+    },
+    {
+      "uid": "caed74b816ab2620",
+      "source_id": "korea_univ_adm",
+      "org": "고려대학교",
+      "org_type": "univ",
+      "title": "세종캠퍼스 입학팀",
+      "link": "https://oku.korea.ac.kr/sejong/index.do",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:25+00:00"
+    },
+    {
+      "uid": "f302b461d0f5e6a0",
+      "source_id": "korea_univ_adm",
+      "org": "고려대학교",
+      "org_type": "univ",
+      "title": "QUICK LINK",
+      "link": "https://oku.korea.ac.kr#secondPage",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:25+00:00"
+    },
+    {
+      "uid": "c6f522ac5f24d7a4",
+      "source_id": "korea_univ_adm",
+      "org": "고려대학교",
+      "org_type": "univ",
+      "title": "이메일주소무단수집거부",
+      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=950",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-27T19:24:25+00:00"
+    },
+    {
+      "uid": "44c55c456ca09db1",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "한국의 영재교육",
+      "link": "https://ged.kedi.re.kr/intro/ged/intro1s1.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "ba4e35f1112d611c",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "국가영재교육프로그램기준",
+      "link": "https://ged.kedi.re.kr/intro/course/prostandard1.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "2c96939849d9ee6f",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "영재교육종합자료실",
+      "link": "https://ged.kedi.re.kr/archives/archivesList.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "a53c6bd42d0a15f0",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "영재수업 이야기",
+      "link": "https://ged.kedi.re.kr/intro/course/confcVideo.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "6af8fd893b0f9ed0",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "역량중심영재교육프로그램",
+      "link": "https://ged.kedi.re.kr/course/index.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "a115e17f39bde29f",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "온라인영재교육프로그램",
+      "link": "https://ged.kedi.re.kr/lms/lmsIndex.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "a1ff110abfbc3737",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "영재교육기관알리미",
+      "link": "https://ged.kedi.re.kr/eduIns/eduInsList.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "b22e53ce3b0281ad",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "재능계발 탐색영재교육 선도학교",
+      "link": "https://ged.kedi.re.kr/lead/ldSchIntro1.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "4709bbb53a7ab49d",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "영재교육국가통계",
+      "link": "https://ged.kedi.re.kr/intro/stss/statNew1.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "402de6e8fe9d29e5",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "영재성발달기록부",
+      "link": "https://ged.kedi.re.kr/greg/index.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "6b6f775a9fdc923f",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "우수교수학습자료 공모전",
+      "link": "https://ged.kedi.re.kr/conference/confcIntro.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "수학",
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육",
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "aed37c3a96cc53e1",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "영재교육 연수원",
+      "link": "https://ged.kedi.re.kr/getc/getcMain.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "dea7797e33c5a3d5",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "영재교육연구센터",
+      "link": "https://ged.kedi.re.kr/intro/ged/intro2s1.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "25a0f292246c7f51",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "영재교육종합데이터베이스 대한민국 영재교육정보 종합관리시스템",
+      "link": "https://ged.kedi.re.kr",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타",
+        "정보/컴퓨터"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "8de517ec8c81b4f1",
+      "source_id": "ged",
+      "org": "영재교육종합데이터베이스(GED)",
+      "org_type": "gov",
+      "title": "선발간편한 영재지원과 교사추천",
+      "link": "https://ged.kedi.re.kr/sel/selIndex.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:36+00:00"
+    },
+    {
+      "uid": "2418e2398f653e82",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "체험학습장 안내",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000223/html/cont0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "3e389c0f0c2aead0",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "K-STEM Bank",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000349/gyoguIntro.do?board_id=ssp",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "95878b9d28a33927",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "OPEN-LAB",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000086/board/BO00000122/CD00000262/list0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "63a07215be675743",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "학생교육 전체보기",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000064/html/cont0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "dc5f180c9dbb1549",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "메이커 스페이스",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000256/html/cont0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "b7c3a0f6c9417d05",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "과학교육정보 나눔방",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000026/html/cont0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타",
+        "정보/컴퓨터"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "a636c3163d4b8d6a",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "제증명 발급안내",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000031/html/cont0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "695ac1899e65286a",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "성희롱·성폭력·스토킹 신고 센터",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000347/html/cont0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "ba79adfcbac5db98",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "시설 및 이용안내",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000135/html/cont0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "9f8aa27f44acd0d4",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "융합과학교육원 소개",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000144/html/cont0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "2d9c6d40738cb8ea",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "천문대 현장체험학습",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000080/html/cont0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타",
+        "지구과학"
+      ],
+      "category": [
+        "영재교육",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "b5d00bb7089d624b",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "온라인 천문교실",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000081/html/cont0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타",
+        "지구과학"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "ab347ebb705ad372",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "토요가족천문교실(예약)",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000084/program/CD00000218/list0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타",
+        "지구과학"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "0adfbb222cabd729",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "토요과학프로그램",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000083/html/cont0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "0c09e9a6bf3464d9",
+      "source_id": "seoul_ssei",
+      "org": "서울시교육청 융합과학교육원",
+      "org_type": "gifted_center",
+      "title": "창의발명교육센터",
+      "link": "https://ssei.sen.go.kr/fus/MI000000000000000085/html/cont0010v.do",
+      "date": null,
+      "grade": [
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "영재교육"
+      ],
+      "collected_at": "2026-12-27T19:24:42+00:00"
+    },
+    {
+      "uid": "18b855804ea28ac1",
+      "source_id": "kpho",
+      "org": "한국물리올림피아드(KPhO)·한국물리학회",
+      "org_type": "olympiad",
+      "title": "[2027년 겨울학교] 입교생 등록 안내(~12/28)",
+      "link": "https://newkpho.kps.or.kr/notice/notice_detail/419",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "물리"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:49+00:00"
+    },
+    {
+      "uid": "0aea688c4aa7512f",
+      "source_id": "kpho",
+      "org": "한국물리올림피아드(KPhO)·한국물리학회",
+      "org_type": "olympiad",
+      "title": "[2027 겨울학교] 2027년 물리올림피아드 겨울학교 입교생 발표 및 등록 안내",
+      "link": "https://newkpho.kps.or.kr/notice/notice_detail/418",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "물리"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:49+00:00"
+    },
+    {
+      "uid": "ae27a6ea890ea426",
+      "source_id": "kpho",
+      "org": "한국물리올림피아드(KPhO)·한국물리학회",
+      "org_type": "olympiad",
+      "title": "[2027 겨울학교] 겨울학교 입교생 모집 안내",
+      "link": "https://newkpho.kps.or.kr/notice/notice_detail/413",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "물리"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:49+00:00"
+    },
+    {
+      "uid": "072442ae7b65d0f3",
+      "source_id": "kpho",
+      "org": "한국물리올림피아드(KPhO)·한국물리학회",
+      "org_type": "olympiad",
+      "title": "[2026 통신교육] 물리올림피아드 일반물리 통신교육 지필평가 성적 발표 안내",
+      "link": "https://newkpho.kps.or.kr/notice/notice_detail/412",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "물리"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:49+00:00"
+    },
+    {
+      "uid": "9adc805175fd29c9",
+      "source_id": "kpho",
+      "org": "한국물리올림피아드(KPhO)·한국물리학회",
+      "org_type": "olympiad",
+      "title": "2025년 물리올림피아드 일반물리 통신교육 접수",
+      "link": "https://newkpho.kps.or.kr/notice/Schedule_notice_detail/32",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "물리"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:49+00:00"
+    },
+    {
+      "uid": "81030ae0d7b8eb38",
+      "source_id": "kpho",
+      "org": "한국물리올림피아드(KPhO)·한국물리학회",
+      "org_type": "olympiad",
+      "title": "2025년 겨울학교",
+      "link": "https://newkpho.kps.or.kr/notice/Schedule_notice_detail/30",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "물리"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:49+00:00"
+    },
+    {
+      "uid": "ade3829730b95332",
+      "source_id": "kpho",
+      "org": "한국물리올림피아드(KPhO)·한국물리학회",
+      "org_type": "olympiad",
+      "title": "2025년 겨울학교 입교생 모집",
+      "link": "https://newkpho.kps.or.kr/notice/Schedule_notice_detail/28",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "물리"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:49+00:00"
+    },
+    {
+      "uid": "4945b66dea4f059d",
+      "source_id": "kpho",
+      "org": "한국물리올림피아드(KPhO)·한국물리학회",
+      "org_type": "olympiad",
+      "title": "2024년 물리올림피아드 일반물리2 통신교육",
+      "link": "https://newkpho.kps.or.kr/notice/Schedule_notice_detail/27",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "물리"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:49+00:00"
+    },
+    {
+      "uid": "14593ab2db9c124d",
+      "source_id": "kpho",
+      "org": "한국물리올림피아드(KPhO)·한국물리학회",
+      "org_type": "olympiad",
+      "title": "2024년 일반물리2 통신교육 등록",
+      "link": "https://newkpho.kps.or.kr/notice/Schedule_notice_detail/26",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "물리"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:49+00:00"
+    },
+    {
+      "uid": "dd3e297d0ec5d2de",
+      "source_id": "kcho",
+      "org": "한국화학올림피아드(KChO)·대한화학회",
+      "org_type": "olympiad",
+      "title": "국제화학올림피아드(IChO)",
+      "link": "https://olympiad.kchem.org/icho/intro",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "화학"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:51+00:00"
+    },
+    {
+      "uid": "b49ff5083b3cf879",
+      "source_id": "kcho",
+      "org": "한국화학올림피아드(KChO)·대한화학회",
+      "org_type": "olympiad",
+      "title": "한국화학올림피아드(KChO)",
+      "link": "https://olympiad.kchem.org/board/10/list",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "화학"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:51+00:00"
+    },
+    {
+      "uid": "a516628ca2575115",
+      "source_id": "kcho",
+      "org": "한국화학올림피아드(KChO)·대한화학회",
+      "org_type": "olympiad",
+      "title": "한국중학생화학대회(KMChC)",
+      "link": "https://olympiad.kchem.org/board/11/list",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "화학"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:51+00:00"
+    },
+    {
+      "uid": "3d691098799fa368",
+      "source_id": "kcho",
+      "org": "한국화학올림피아드(KChO)·대한화학회",
+      "org_type": "olympiad",
+      "title": "대회문제 및 풀이",
+      "link": "https://olympiad.kchem.org/board/17/list",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "화학"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:51+00:00"
+    },
+    {
+      "uid": "441529116cf29e68",
+      "source_id": "kcho",
+      "org": "한국화학올림피아드(KChO)·대한화학회",
+      "org_type": "olympiad",
+      "title": "온라인 교육 해설 영상",
+      "link": "https://olympiad.kchem.org/board/19/list",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "화학"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:51+00:00"
+    },
+    {
+      "uid": "e12ccec2d35e0463",
+      "source_id": "kcho",
+      "org": "한국화학올림피아드(KChO)·대한화학회",
+      "org_type": "olympiad",
+      "title": "자주묻는 질문(FAQ)",
+      "link": "https://olympiad.kchem.org/board/group/faq/list",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "화학"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:51+00:00"
+    },
+    {
+      "uid": "05ca36a6cc667d6b",
+      "source_id": "kbo",
+      "org": "한국생물올림피아드(KBO)",
+      "org_type": "olympiad",
+      "title": "이수증 발급받기",
+      "link": "https://kbo.bioedu.kr/courses/2026-kbo-4th-remote-complete-course/",
+      "date": null,
+      "grade": [
+        "고등"
+      ],
+      "field": [
+        "생명과학"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:54+00:00"
+    },
+    {
+      "uid": "fe02fead5bfbd837",
+      "source_id": "koi",
+      "org": "한국정보올림피아드(KOI)·한국정보과학회",
+      "org_type": "olympiad",
+      "title": "최종 결과 발표",
+      "link": "https://results.koi.or.kr",
+      "date": null,
+      "grade": [
+        "고등",
+        "중등",
+        "초등"
+      ],
+      "field": [
+        "정보/컴퓨터"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-27T19:24:55+00:00"
     },
     {
       "uid": "e0a73d86abcb3358",
@@ -6027,1489 +7512,6 @@
         "행사/설명회"
       ],
       "collected_at": "2026-12-27T12:33:46+00:00"
-    },
-    {
-      "uid": "0c225de51c2d55a5",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "English Site",
-      "link": "https://www.dgist.ac.kr/iuadm/index.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "0a3c5e12fa213964",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "Channel D",
-      "link": "https://www.dgist.ac.kr/bbs/BBSMSTR_000000000080/list.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "d3403dfd9f486f9c",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "Why DGIST",
-      "link": "https://www.dgist.ac.kr/adm/sub01_01.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "61ab2ccc3cc0cd26",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "융복합대학 안내",
-      "link": "https://www.dgist.ac.kr/adm/sub01_02.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "efd91609385853db",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "과학영재선발제도",
-      "link": "https://www.dgist.ac.kr/prog/admsnQlscrTme/adm/sub02_07/intro.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "cb709de0f98e79d7",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "DGIST OPEN Campus",
-      "link": "https://www.dgist.ac.kr/prog/openCampus/adm/sub03_04/list.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "5ba2b4b9b124d574",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "입학자료 열람 및 다운로드",
-      "link": "https://www.dgist.ac.kr/prog/mtcltnData/adm/sub04_05/list.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "10c950d011ad8904",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "Facebook",
-      "link": "https://www.facebook.com/DGIST.KOREA",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "fee7ddf139a06902",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "Instagram",
-      "link": "https://www.instagram.com/dgist_korea/?hl=ko",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "58a79b1757660466",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "LinkedIN",
-      "link": "https://www.linkedin.com/school/dgist-daegu-gyeongbuk-institute-of-science-and-technology/about/",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "82539321b5b20c1b",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "Kakao Channel",
-      "link": "https://pf.kakao.com/_xetEPxb",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "b6f5dc62648fde8a",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "DGIST 대표",
-      "link": "https://www.dgist.ac.kr/kor/index.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "37ca966b4eb10996",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "DGIST 입학",
-      "link": "https://www.dgist.ac.kr/adm/index.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "67d6eeaa5c504fbb",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "DGIST 학생포털",
-      "link": "http://my.dgist.ac.kr/login.jsp",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "36f6169e5434af85",
-      "source_id": "dgist_adm",
-      "org": "DGIST",
-      "org_type": "univ",
-      "title": "DGIST Easy IT",
-      "link": "http://easyit.dgist.ac.kr/",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:51+00:00"
-    },
-    {
-      "uid": "c14ab210dc434078",
-      "source_id": "korea_univ_adm",
-      "org": "고려대학교",
-      "org_type": "univ",
-      "title": "모집요강(전기)",
-      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=690",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "공학",
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:56+00:00"
-    },
-    {
-      "uid": "88ff16390d66a879",
-      "source_id": "korea_univ_adm",
-      "org": "고려대학교",
-      "org_type": "univ",
-      "title": "모집요강(후기)",
-      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=1370",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:56+00:00"
-    },
-    {
-      "uid": "0a0e6530bc2acd56",
-      "source_id": "korea_univ_adm",
-      "org": "고려대학교",
-      "org_type": "univ",
-      "title": "전년도 모집요강",
-      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=740",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:56+00:00"
-    },
-    {
-      "uid": "420cacd62a667506",
-      "source_id": "korea_univ_adm",
-      "org": "고려대학교",
-      "org_type": "univ",
-      "title": "입시 관련 영상",
-      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=760",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:56+00:00"
-    },
-    {
-      "uid": "2614d5252d862489",
-      "source_id": "korea_univ_adm",
-      "org": "고려대학교",
-      "org_type": "univ",
-      "title": "성적표 리포팅 도착확인",
-      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=1010",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:56+00:00"
-    },
-    {
-      "uid": "de4e11c200fbce2f",
-      "source_id": "korea_univ_adm",
-      "org": "고려대학교",
-      "org_type": "univ",
-      "title": "고교별 합격자 조회",
-      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=1000",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:56+00:00"
-    },
-    {
-      "uid": "18e4f69e051a515e",
-      "source_id": "korea_univ_adm",
-      "org": "고려대학교",
-      "org_type": "univ",
-      "title": "International Students",
-      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=700",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:56+00:00"
-    },
-    {
-      "uid": "42d412ecbae18207",
-      "source_id": "korea_univ_adm",
-      "org": "고려대학교",
-      "org_type": "univ",
-      "title": "다양한 전공제도",
-      "link": "https://registrar.korea.ac.kr/eduinfo/info/major_double.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:56+00:00"
-    },
-    {
-      "uid": "ef77853b86722b50",
-      "source_id": "korea_univ_adm",
-      "org": "고려대학교",
-      "org_type": "univ",
-      "title": "입학처 오시는 길",
-      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=880",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:56+00:00"
-    },
-    {
-      "uid": "0f6f4d7726edea9c",
-      "source_id": "korea_univ_adm",
-      "org": "고려대학교",
-      "org_type": "univ",
-      "title": "서울캠퍼스 입학처",
-      "link": "https://oku.korea.ac.kr/oku/index.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:56+00:00"
-    },
-    {
-      "uid": "caed74b816ab2620",
-      "source_id": "korea_univ_adm",
-      "org": "고려대학교",
-      "org_type": "univ",
-      "title": "세종캠퍼스 입학팀",
-      "link": "https://oku.korea.ac.kr/sejong/index.do",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:56+00:00"
-    },
-    {
-      "uid": "f302b461d0f5e6a0",
-      "source_id": "korea_univ_adm",
-      "org": "고려대학교",
-      "org_type": "univ",
-      "title": "QUICK LINK",
-      "link": "https://oku.korea.ac.kr#secondPage",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:56+00:00"
-    },
-    {
-      "uid": "c6f522ac5f24d7a4",
-      "source_id": "korea_univ_adm",
-      "org": "고려대학교",
-      "org_type": "univ",
-      "title": "이메일주소무단수집거부",
-      "link": "https://oku.korea.ac.kr/oku/cms/FR_CON/index.do?MENU_ID=950",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-27T12:33:56+00:00"
-    },
-    {
-      "uid": "44c55c456ca09db1",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "한국의 영재교육",
-      "link": "https://ged.kedi.re.kr/intro/ged/intro1s1.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "ba4e35f1112d611c",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "국가영재교육프로그램기준",
-      "link": "https://ged.kedi.re.kr/intro/course/prostandard1.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "2c96939849d9ee6f",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "영재교육종합자료실",
-      "link": "https://ged.kedi.re.kr/archives/archivesList.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "a53c6bd42d0a15f0",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "영재수업 이야기",
-      "link": "https://ged.kedi.re.kr/intro/course/confcVideo.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "6af8fd893b0f9ed0",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "역량중심영재교육프로그램",
-      "link": "https://ged.kedi.re.kr/course/index.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "a115e17f39bde29f",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "온라인영재교육프로그램",
-      "link": "https://ged.kedi.re.kr/lms/lmsIndex.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "a1ff110abfbc3737",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "영재교육기관알리미",
-      "link": "https://ged.kedi.re.kr/eduIns/eduInsList.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "b22e53ce3b0281ad",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "재능계발 탐색영재교육 선도학교",
-      "link": "https://ged.kedi.re.kr/lead/ldSchIntro1.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "4709bbb53a7ab49d",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "영재교육국가통계",
-      "link": "https://ged.kedi.re.kr/intro/stss/statNew1.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "402de6e8fe9d29e5",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "영재성발달기록부",
-      "link": "https://ged.kedi.re.kr/greg/index.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "6b6f775a9fdc923f",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "우수교수학습자료 공모전",
-      "link": "https://ged.kedi.re.kr/conference/confcIntro.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "수학",
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육",
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "aed37c3a96cc53e1",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "영재교육 연수원",
-      "link": "https://ged.kedi.re.kr/getc/getcMain.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "dea7797e33c5a3d5",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "영재교육연구센터",
-      "link": "https://ged.kedi.re.kr/intro/ged/intro2s1.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "25a0f292246c7f51",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "영재교육종합데이터베이스 대한민국 영재교육정보 종합관리시스템",
-      "link": "https://ged.kedi.re.kr",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타",
-        "정보/컴퓨터"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "8de517ec8c81b4f1",
-      "source_id": "ged",
-      "org": "영재교육종합데이터베이스(GED)",
-      "org_type": "gov",
-      "title": "선발간편한 영재지원과 교사추천",
-      "link": "https://ged.kedi.re.kr/sel/selIndex.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:06+00:00"
-    },
-    {
-      "uid": "2418e2398f653e82",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "체험학습장 안내",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000223/html/cont0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육",
-        "행사/설명회"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "3e389c0f0c2aead0",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "K-STEM Bank",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000349/gyoguIntro.do?board_id=ssp",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "95878b9d28a33927",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "OPEN-LAB",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000086/board/BO00000122/CD00000262/list0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "63a07215be675743",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "학생교육 전체보기",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000064/html/cont0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "dc5f180c9dbb1549",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "메이커 스페이스",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000256/html/cont0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "b7c3a0f6c9417d05",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "과학교육정보 나눔방",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000026/html/cont0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타",
-        "정보/컴퓨터"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "a636c3163d4b8d6a",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "제증명 발급안내",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000031/html/cont0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "695ac1899e65286a",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "성희롱·성폭력·스토킹 신고 센터",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000347/html/cont0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "ba79adfcbac5db98",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "시설 및 이용안내",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000135/html/cont0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "9f8aa27f44acd0d4",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "융합과학교육원 소개",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000144/html/cont0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "2d9c6d40738cb8ea",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "천문대 현장체험학습",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000080/html/cont0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타",
-        "지구과학"
-      ],
-      "category": [
-        "영재교육",
-        "행사/설명회"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "b5d00bb7089d624b",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "온라인 천문교실",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000081/html/cont0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타",
-        "지구과학"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "ab347ebb705ad372",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "토요가족천문교실(예약)",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000084/program/CD00000218/list0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타",
-        "지구과학"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "0adfbb222cabd729",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "토요과학프로그램",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000083/html/cont0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "0c09e9a6bf3464d9",
-      "source_id": "seoul_ssei",
-      "org": "서울시교육청 융합과학교육원",
-      "org_type": "gifted_center",
-      "title": "창의발명교육센터",
-      "link": "https://ssei.sen.go.kr/fus/MI000000000000000085/html/cont0010v.do",
-      "date": null,
-      "grade": [
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "영재교육"
-      ],
-      "collected_at": "2026-12-27T12:34:10+00:00"
-    },
-    {
-      "uid": "18b855804ea28ac1",
-      "source_id": "kpho",
-      "org": "한국물리올림피아드(KPhO)·한국물리학회",
-      "org_type": "olympiad",
-      "title": "[2027년 겨울학교] 입교생 등록 안내(~12/28)",
-      "link": "https://newkpho.kps.or.kr/notice/notice_detail/419",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "물리"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:17+00:00"
-    },
-    {
-      "uid": "0aea688c4aa7512f",
-      "source_id": "kpho",
-      "org": "한국물리올림피아드(KPhO)·한국물리학회",
-      "org_type": "olympiad",
-      "title": "[2027 겨울학교] 2027년 물리올림피아드 겨울학교 입교생 발표 및 등록 안내",
-      "link": "https://newkpho.kps.or.kr/notice/notice_detail/418",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "물리"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:17+00:00"
-    },
-    {
-      "uid": "ae27a6ea890ea426",
-      "source_id": "kpho",
-      "org": "한국물리올림피아드(KPhO)·한국물리학회",
-      "org_type": "olympiad",
-      "title": "[2027 겨울학교] 겨울학교 입교생 모집 안내",
-      "link": "https://newkpho.kps.or.kr/notice/notice_detail/413",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "물리"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:17+00:00"
-    },
-    {
-      "uid": "072442ae7b65d0f3",
-      "source_id": "kpho",
-      "org": "한국물리올림피아드(KPhO)·한국물리학회",
-      "org_type": "olympiad",
-      "title": "[2026 통신교육] 물리올림피아드 일반물리 통신교육 지필평가 성적 발표 안내",
-      "link": "https://newkpho.kps.or.kr/notice/notice_detail/412",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "물리"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:17+00:00"
-    },
-    {
-      "uid": "9adc805175fd29c9",
-      "source_id": "kpho",
-      "org": "한국물리올림피아드(KPhO)·한국물리학회",
-      "org_type": "olympiad",
-      "title": "2025년 물리올림피아드 일반물리 통신교육 접수",
-      "link": "https://newkpho.kps.or.kr/notice/Schedule_notice_detail/32",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "물리"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:17+00:00"
-    },
-    {
-      "uid": "81030ae0d7b8eb38",
-      "source_id": "kpho",
-      "org": "한국물리올림피아드(KPhO)·한국물리학회",
-      "org_type": "olympiad",
-      "title": "2025년 겨울학교",
-      "link": "https://newkpho.kps.or.kr/notice/Schedule_notice_detail/30",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "물리"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:17+00:00"
-    },
-    {
-      "uid": "ade3829730b95332",
-      "source_id": "kpho",
-      "org": "한국물리올림피아드(KPhO)·한국물리학회",
-      "org_type": "olympiad",
-      "title": "2025년 겨울학교 입교생 모집",
-      "link": "https://newkpho.kps.or.kr/notice/Schedule_notice_detail/28",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "물리"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:17+00:00"
-    },
-    {
-      "uid": "4945b66dea4f059d",
-      "source_id": "kpho",
-      "org": "한국물리올림피아드(KPhO)·한국물리학회",
-      "org_type": "olympiad",
-      "title": "2024년 물리올림피아드 일반물리2 통신교육",
-      "link": "https://newkpho.kps.or.kr/notice/Schedule_notice_detail/27",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "물리"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:17+00:00"
-    },
-    {
-      "uid": "14593ab2db9c124d",
-      "source_id": "kpho",
-      "org": "한국물리올림피아드(KPhO)·한국물리학회",
-      "org_type": "olympiad",
-      "title": "2024년 일반물리2 통신교육 등록",
-      "link": "https://newkpho.kps.or.kr/notice/Schedule_notice_detail/26",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "물리"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:17+00:00"
-    },
-    {
-      "uid": "dd3e297d0ec5d2de",
-      "source_id": "kcho",
-      "org": "한국화학올림피아드(KChO)·대한화학회",
-      "org_type": "olympiad",
-      "title": "국제화학올림피아드(IChO)",
-      "link": "https://olympiad.kchem.org/icho/intro",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "화학"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:19+00:00"
-    },
-    {
-      "uid": "b49ff5083b3cf879",
-      "source_id": "kcho",
-      "org": "한국화학올림피아드(KChO)·대한화학회",
-      "org_type": "olympiad",
-      "title": "한국화학올림피아드(KChO)",
-      "link": "https://olympiad.kchem.org/board/10/list",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "화학"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:19+00:00"
-    },
-    {
-      "uid": "a516628ca2575115",
-      "source_id": "kcho",
-      "org": "한국화학올림피아드(KChO)·대한화학회",
-      "org_type": "olympiad",
-      "title": "한국중학생화학대회(KMChC)",
-      "link": "https://olympiad.kchem.org/board/11/list",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "화학"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:19+00:00"
-    },
-    {
-      "uid": "3d691098799fa368",
-      "source_id": "kcho",
-      "org": "한국화학올림피아드(KChO)·대한화학회",
-      "org_type": "olympiad",
-      "title": "대회문제 및 풀이",
-      "link": "https://olympiad.kchem.org/board/17/list",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "화학"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:19+00:00"
-    },
-    {
-      "uid": "441529116cf29e68",
-      "source_id": "kcho",
-      "org": "한국화학올림피아드(KChO)·대한화학회",
-      "org_type": "olympiad",
-      "title": "온라인 교육 해설 영상",
-      "link": "https://olympiad.kchem.org/board/19/list",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "화학"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:19+00:00"
-    },
-    {
-      "uid": "e12ccec2d35e0463",
-      "source_id": "kcho",
-      "org": "한국화학올림피아드(KChO)·대한화학회",
-      "org_type": "olympiad",
-      "title": "자주묻는 질문(FAQ)",
-      "link": "https://olympiad.kchem.org/board/group/faq/list",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등"
-      ],
-      "field": [
-        "화학"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:19+00:00"
-    },
-    {
-      "uid": "05ca36a6cc667d6b",
-      "source_id": "kbo",
-      "org": "한국생물올림피아드(KBO)",
-      "org_type": "olympiad",
-      "title": "이수증 발급받기",
-      "link": "https://kbo.bioedu.kr/courses/2026-kbo-4th-remote-complete-course/",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "생명과학"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:22+00:00"
-    },
-    {
-      "uid": "fe02fead5bfbd837",
-      "source_id": "koi",
-      "org": "한국정보올림피아드(KOI)·한국정보과학회",
-      "org_type": "olympiad",
-      "title": "최종 결과 발표",
-      "link": "https://results.koi.or.kr",
-      "date": null,
-      "grade": [
-        "고등",
-        "중등",
-        "초등"
-      ],
-      "field": [
-        "정보/컴퓨터"
-      ],
-      "category": [
-        "올림피아드/대회"
-      ],
-      "collected_at": "2026-12-27T12:34:23+00:00"
     },
     {
       "uid": "33590467b84259a5",
